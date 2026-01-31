@@ -1,0 +1,16 @@
+Create variables String[] Ids, double [] totalRevenue, int [] errorLines, and int currentLine
+import the file.io class
+import the printWriter class
+import the scanner class and create a scanner object
+Create a method that opens and reads through all lines of a text document using this scanner
+This would be done with a while loop that is based upon the current line of the file containing data
+If the line cannot be read throw an exception then catch it and add currentLine to errorLines
+For each line that can be read use a for loop to scan through Ids for matches, if no matches add the id to Ids
+Multiply the price and quantity that the scanner read to get Revenue
+Then add the revenue of the line to the element of totalRevenue that corresponds with the Id
+At the end of the method close the file
+Run an iteration of this method for each file
+Then create a printWriter object
+Open the Daily Report file
+Use for loops to print the parallel arrays Ids and totalRevenue
+Then use another for loop to display all of the errorLines
